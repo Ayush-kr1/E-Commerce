@@ -100,7 +100,7 @@ Perfect for:
 
 ### 1️⃣ Clone the repository
 bash
-git clone https://github.com/AnkitAHIRWAR05/Ekart.git
+git clone https://github.com/Ayush-kr1/E-Commerce.git
 
 cd backend
 npm install
@@ -145,7 +145,6 @@ VITE_URL=http://localhost:8000
 # Razorpay Public Key
 VITE_RAZORPAY_KEY_ID=demo_key
 
-👨‍💻 Author
-Ankit Ahirwar
+👨‍💻 Author Ayush Kumar
 
 
